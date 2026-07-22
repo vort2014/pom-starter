@@ -1,0 +1,24 @@
+<project>
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>io.github.vort2014</groupId>
+    <artifactId>pom-starter</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+
+    <properties>
+        <!-- https://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-release.html -->
+        <maven.compiler.release>25</maven.compiler.release>
+        <!-- https://maven.apache.org/plugins/maven-resources-plugin/examples/encoding.html -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <!-- for all maven reporting plugins -->
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+
+        <!-- maven build timestamp -->
+        <maven.build.timestamp>${maven.build.timestamp}</maven.build.timestamp>
+        <maven.build.timestamp.format>yyyy-MM-dd'T'HH:mm:ss.SSS</maven.build.timestamp.format>
+
+        <!-- plugins version -->
+
+        <!-- libraries version -->
+    </properties>
+</project>
